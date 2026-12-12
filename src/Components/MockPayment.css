@@ -1,0 +1,216 @@
+
+.mock-payment-page {
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  background: #F7F6F2;
+}
+
+.mock-payment-card {
+  width: 100%;
+  max-width: 480px;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.mock-payment-icon {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff0e8;
+  border-radius: 50%;
+  font-size: 30px;
+}
+
+.mock-payment-card h2 {
+  color: #211F1C;
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+
+.mock-subtitle {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.mock-test-label {
+  display: inline-block;
+  padding: 8px 15px;
+  border-radius: 20px;
+  background: #fff0e8;
+  color: #D96A2B;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.mock-amount-section {
+  margin: 25px 0;
+  padding: 22px;
+  background: #F7F6F2;
+  border-radius: 12px;
+}
+
+.mock-amount-section p {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.mock-amount-section h1 {
+  color: #D96A2B;
+  font-size: 35px;
+  margin: 0;
+}
+
+.mock-order-info {
+  text-align: left;
+  margin: 25px 0;
+}
+
+.mock-order-info p {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.mock-order-info span {
+  color: #777;
+}
+
+.mock-order-info strong {
+  color: #211F1C;
+  text-align: right;
+}
+
+.mock-status.success {
+  color: #168544;
+}
+
+.mock-status.failed {
+  color: #dc3545;
+}
+
+.mock-status.pending {
+  color: #D96A2B;
+}
+
+.mock-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.mock-success-btn,
+.mock-failure-btn,
+.mock-retry-btn,
+.mock-back-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.mock-success-btn {
+  background: #198754;
+  color: white;
+}
+
+.mock-success-btn:hover {
+  background: #146c43;
+}
+
+.mock-failure-btn {
+  background: #dc3545;
+  color: white;
+}
+
+.mock-failure-btn:hover {
+  background: #bb2d3b;
+}
+
+.mock-retry-btn {
+  background: #D96A2B;
+  color: white;
+}
+
+.mock-retry-btn:hover {
+  background: #b9531d;
+}
+
+.mock-result {
+  padding: 18px;
+  margin: 20px 0;
+  border-radius: 10px;
+}
+
+.mock-result h3 {
+  margin-bottom: 10px;
+}
+
+.mock-result p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.success-result {
+  background: #eaf7ef;
+  color: #168544;
+}
+
+.failure-result {
+  background: #fff0f0;
+  color: #dc3545;
+}
+
+.mock-cancel-btn {
+  margin-top: 20px;
+  background: transparent;
+  color: #D96A2B;
+  border: none;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.mock-cancel-btn:hover {
+  text-decoration: underline;
+}
+
+.mock-back-btn {
+  margin-top: 15px;
+  background: #D96A2B;
+  color: white;
+}
+
+@media (max-width: 500px) {
+  .mock-payment-card {
+    padding: 25px 18px;
+  }
+
+  .mock-payment-card h2 {
+    font-size: 23px;
+  }
+
+  .mock-amount-section h1 {
+    font-size: 30px;
+  }
+}

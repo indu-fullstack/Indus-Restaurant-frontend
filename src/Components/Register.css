@@ -1,0 +1,202 @@
+
+.register-page {
+  min-height: 85vh;
+  background: #F7F6F2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 45px 6%;
+  font-family: 'Poppins', sans-serif;
+}
+
+.register-container {
+  width: 100%;
+  max-width: 1100px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: white;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 15px 45px rgba(0,0,0,0.09);
+}
+
+.register-image-section {
+  background:
+    linear-gradient(rgba(25,20,15,0.35), rgba(25,20,15,0.75)),
+    url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1000")
+    center/cover;
+  display: flex;
+  align-items: flex-end;
+  padding: 55px;
+}
+
+.register-image-overlay {
+  color: white;
+}
+
+.register-image-overlay span {
+  color: #F5B27B;
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: 600;
+}
+
+.register-image-overlay h1 {
+  font-size: 43px;
+  line-height: 1.2;
+  margin: 18px 0;
+}
+
+.register-image-overlay p {
+  color: #eee;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.register-form-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 45px;
+}
+
+.register-form-wrapper {
+  width: 100%;
+  max-width: 390px;
+}
+
+.register-brand {
+  font-size: 30px;
+  font-weight: 700;
+  color: #211F1C;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.register-brand span {
+  color: #D96A2B;
+}
+
+.register-tagline {
+  color: #D96A2B;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.register-form-wrapper h2 {
+  color: #211F1C;
+  font-size: 25px;
+  margin: 10px 0;
+}
+
+.register-description {
+  color: #766F66;
+  font-size: 13px;
+  margin-bottom: 22px;
+}
+
+.register-input-group {
+  margin-bottom: 15px;
+}
+
+.register-input-group label {
+  display: block;
+  font-size: 12px;
+  color: #211F1C;
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+
+.register-input-group input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #DEDAD2;
+  border-radius: 9px;
+  outline: none;
+  font-family: inherit;
+  font-size: 12px;
+  background: #FDFCF9;
+}
+
+.register-input-group input:focus {
+  border-color: #D96A2B;
+  box-shadow: 0 0 0 3px rgba(217,106,43,0.1);
+}
+
+.register-password-wrapper {
+  position: relative;
+}
+
+.register-password-wrapper input {
+  padding-right: 65px;
+}
+
+.register-password-toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #D96A2B;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.register-submit-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 30px;
+  background: #D96A2B;
+  color: white;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 8px;
+}
+
+.register-submit-btn:hover {
+  background: #B85B28;
+  transform: translateY(-2px);
+}
+
+.register-switch {
+  text-align: center;
+  color: #766F66;
+  font-size: 12px;
+  margin-top: 22px;
+}
+
+.register-switch a {
+  color: #D96A2B;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+@media(max-width: 800px) {
+  .register-container {
+    grid-template-columns: 1fr;
+  }
+
+  .register-image-section {
+    min-height: 230px;
+    padding: 30px;
+  }
+
+  .register-image-overlay h1 {
+    font-size: 30px;
+  }
+
+  .register-form-section {
+    padding: 35px 25px;
+  }
+}
+
+@media(max-width: 450px) {
+  .register-page {
+    padding: 20px 12px;
+  }
+}

@@ -1,0 +1,168 @@
+
+.order-details-page {
+  min-height: 100vh;
+  background: #F7F6F2;
+  padding: 65px 9%;
+}
+
+.order-details-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.order-details-header > p {
+  color: #D96A2B;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.order-details-header h1 {
+  color: #211F1C;
+  font-size: 38px;
+  margin: 12px 0;
+}
+
+.order-details-header span {
+  color: #766F66;
+  font-size: 14px;
+}
+
+.order-details-content {
+  max-width: 850px;
+  margin: auto;
+  background: white;
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 5px 22px rgba(0,0,0,0.05);
+}
+
+.details-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #eeeae3;
+}
+
+.details-top > div > span {
+  color: #999087;
+  font-size: 11px;
+  letter-spacing: 1px;
+  font-weight: bold;
+}
+
+.details-top h2 {
+  color: #211F1C;
+  margin: 7px 0 0;
+}
+
+.details-status {
+  background: #FFF1E8;
+  color: #D96A2B;
+  padding: 8px 17px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.details-section {
+  padding: 24px 0;
+  border-bottom: 1px solid #eeeae3;
+}
+
+.details-section h3 {
+  color: #211F1C;
+  font-size: 19px;
+  margin: 0 0 17px;
+}
+
+.details-section p {
+  color: #766F66;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 8px 0;
+}
+
+.details-section strong {
+  color: #211F1C;
+}
+
+.details-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #f1eee9;
+}
+
+.details-item h4 {
+  color: #211F1C;
+  margin: 0 0 5px;
+}
+
+.details-item p {
+  margin: 0;
+}
+
+.details-item > span {
+  color: #D96A2B;
+  font-weight: bold;
+}
+
+.delivery-address p:first-child {
+  color: #211F1C;
+  font-weight: bold;
+}
+
+.details-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 0;
+}
+
+.details-total span {
+  color: #211F1C;
+  font-weight: 600;
+}
+
+.details-total h2 {
+  color: #D96A2B;
+  margin: 0;
+}
+
+.back-history-btn {
+  background: #D96A2B;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.back-history-btn:hover {
+  background: #B85B28;
+}
+
+@media (max-width: 650px) {
+
+  .order-details-page {
+    padding: 45px 5%;
+  }
+
+  .order-details-header h1 {
+    font-size: 30px;
+  }
+
+  .order-details-content {
+    padding: 22px;
+  }
+
+  .details-total {
+    gap: 15px;
+  }
+
+}

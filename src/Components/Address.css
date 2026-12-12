@@ -1,0 +1,184 @@
+
+.address-page {
+  min-height: 85vh;
+  background: #F7F6F2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 45px 6%;
+  font-family: 'Poppins', sans-serif;
+}
+
+.address-container {
+  width: 100%;
+  max-width: 1100px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: white;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 15px 45px rgba(0,0,0,0.09);
+}
+
+.address-image-section {
+  background:
+    linear-gradient(rgba(25,20,15,0.35), rgba(25,20,15,0.75)),
+    url("https://images.unsplash.com/photo-1556911220-bff31c812dba?w=1000")
+    center/cover;
+  display: flex;
+  align-items: flex-end;
+  padding: 55px;
+}
+
+.address-image-overlay {
+  color: white;
+}
+
+.address-image-overlay span {
+  color: #F5B27B;
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: 600;
+}
+
+.address-image-overlay h1 {
+  font-size: 43px;
+  line-height: 1.2;
+  margin: 18px 0;
+}
+
+.address-image-overlay p {
+  color: #eee;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.address-form-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 45px;
+}
+
+.address-form-wrapper {
+  width: 100%;
+  max-width: 390px;
+}
+
+.address-brand {
+  font-size: 30px;
+  font-weight: 700;
+  color: #211F1C;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.address-brand span {
+  color: #D96A2B;
+}
+
+.address-tagline {
+  color: #D96A2B;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.address-form-wrapper h2 {
+  color: #211F1C;
+  font-size: 25px;
+  margin: 10px 0;
+}
+
+.address-description {
+  color: #766F66;
+  font-size: 13px;
+  margin-bottom: 22px;
+}
+
+.address-input-group {
+  margin-bottom: 15px;
+}
+
+.address-input-group label {
+  display: block;
+  font-size: 12px;
+  color: #211F1C;
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+
+.address-input-group input,
+.address-input-group select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #DEDAD2;
+  border-radius: 9px;
+  outline: none;
+  font-family: inherit;
+  font-size: 12px;
+  background: #FDFCF9;
+  color: #211F1C;
+}
+
+.address-input-group input:focus,
+.address-input-group select:focus {
+  border-color: #D96A2B;
+  box-shadow: 0 0 0 3px rgba(217,106,43,0.1);
+}
+
+.address-submit-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 30px;
+  background: #D96A2B;
+  color: white;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 8px;
+}
+
+.address-submit-btn:hover {
+  background: #B85B28;
+  transform: translateY(-2px);
+}
+
+.address-back-link {
+  text-align: center;
+  font-size: 12px;
+  margin-top: 22px;
+}
+
+.address-back-link a {
+  color: #D96A2B;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+@media(max-width: 800px) {
+  .address-container {
+    grid-template-columns: 1fr;
+  }
+
+  .address-image-section {
+    min-height: 230px;
+    padding: 30px;
+  }
+
+  .address-image-overlay h1 {
+    font-size: 30px;
+  }
+
+  .address-form-section {
+    padding: 35px 25px;
+  }
+}
+
+@media(max-width: 450px) {
+  .address-page {
+    padding: 20px 12px;
+  }
+}
