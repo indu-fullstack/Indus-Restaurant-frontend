@@ -50,7 +50,7 @@ function Footer() {
         <div className="footer-contact">
           <h3>Get In Touch</h3>
           <p>📍 Guntur, Andhra Pradesh</p>
-          <p>📞 +91 1330133055</p>
+          <p>📞 +91 5556451020</p>
           <p>✉️ indusrestaurant@gmail.com</p>
 
           
